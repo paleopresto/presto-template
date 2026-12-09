@@ -7,7 +7,7 @@ type: software
 authors:
 - family-names: Your last name
   given-names: Your first name
-url: https://github.com/DaveEdge1/presto-template
+url: https://github.com/paleopresto/presto-template
 references:
 - type: article
   title: 'REPLACE: cite the paper that introduces your reconstruction method here'

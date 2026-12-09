@@ -33,9 +33,9 @@
 
 ## Outputs
 
-- **Visualization:** https://daveedge1.github.io/presto-template/
-- **Releases:** https://github.com/DaveEdge1/presto-template/releases
-- **Template source:** https://github.com/DaveEdge1/presto-template
+- **Visualization:** https://paleopresto.github.io/presto-template/
+- **Releases:** https://github.com/paleopresto/presto-template/releases
+- **Template source:** https://github.com/paleopresto/presto-template
 
 ## Workflows
 

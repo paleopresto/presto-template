@@ -5,9 +5,9 @@ This template ships as a runnable demo (the placeholder algorithm averages all P
 ## 1. Quick start
 
 ```sh
-# Use the GitHub "Use this template" button on https://github.com/DaveEdge1/presto-template,
+# Use the GitHub "Use this template" button on https://github.com/paleopresto/presto-template,
 # or clone + push to a new repo of your own.
-git clone https://github.com/DaveEdge1/presto-template.git my-reconstruction
+git clone https://github.com/paleopresto/presto-template.git my-reconstruction
 cd my-reconstruction
 gh repo create my-reconstruction --public --source=. --push
 ```
@@ -55,14 +55,14 @@ After each step, push and watch the Actions tab. The Docker build caches everyth
 
 `visualize.yml` autodetects spatial vs. 1D output by inspecting your `.nc` file's dims:
 
-- **`{lat, lon}` ⊆ dims** → routes to the [`presto-viz` reusable workflow](https://github.com/DaveEdge1/presto-viz) (the interactive map UI used by LMR2 and Holocene-DA).
+- **`{lat, lon}` ⊆ dims** → routes to the [`presto-viz` reusable workflow](https://github.com/paleopresto/presto-viz) (the interactive map UI used by LMR2 and Holocene-DA).
 - **Otherwise** → routes to a static GitHub Pages site with a tile UI that surfaces every PNG in `$OUT/figures/` plus the CSV/NetCDF as downloads.
 
 **Forcing the static path** (even if your output happens to have lat/lon): add `FORCE_STATIC_VIZ=true` as a step env var in the `inspect-output` job of `visualize.yml` and short-circuit the detection.
 
 **Customizing the static UI:** edit the `cat > ./static-viz/index.html` heredoc inside `visualize-static`. The CSS is intentionally framework-free so you can edit without learning a build tool.
 
-**Customizing presto-viz behavior:** see the `DaveEdge1/presto-viz` repo for the inputs the reusable workflow accepts. Most authors don't customize it.
+**Customizing presto-viz behavior:** see the `paleopresto/presto-viz` repo for the inputs the reusable workflow accepts. Most authors don't customize it.
 
 ## 5. Optional workflows
 
@@ -109,8 +109,8 @@ Everything below is wired correctly out of the box — you should never need to 
 
 When stuck, read these for patterns that work:
 
-- **[`DaveEdge1/presto-holocene_da`](https://github.com/DaveEdge1/presto-holocene_da)** — gridded NetCDF output, presto-viz visualization, pre-built `davidedge/lipd_webapps:holocene_da` base image.
-- **[`DaveEdge1/LMR2`](https://github.com/DaveEdge1/LMR2)** — gridded output, conda env from `environment.yml`, presto-viz visualization with custom validation step.
-- **[`DaveEdge1/presto-BayGMST`](https://github.com/DaveEdge1/presto-BayGMST)** — 1D output, R/Stan stack (custom Dockerfile), static-Pages visualization.
+- **[`paleopresto/presto-12k-DA`](https://github.com/paleopresto/presto-12k-DA)** — gridded NetCDF output, presto-viz visualization, pre-built `davidedge/lipd_webapps:holocene_da` base image.
+- **[`paleopresto/presto-2k-DA`](https://github.com/paleopresto/presto-2k-DA)** — gridded output, conda env from `environment.yml`, presto-viz visualization with custom validation step.
+- **[`paleopresto/presto-2k-BayGMST`](https://github.com/paleopresto/presto-2k-BayGMST)** — 1D output, R/Stan stack (custom Dockerfile), static-Pages visualization.
 
 When you hit a problem that one of these has solved, port their solution.
