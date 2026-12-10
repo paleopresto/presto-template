@@ -8,7 +8,7 @@ directory; add more figures here as your output schema grows.
 ──────────────────────────────────────────────────────────────────────
 TODO: REPLACE with your own plotting code.
 
-Useful patterns from existing PReSto templates:
+Useful patterns from existing Presto templates:
     • LMR2 produces lat/lon maps of trend + climatology bands.
     • Holocene-DA produces composite time-series + spatial-anomaly maps.
     • BayGMST produces a reconstruction TS, posterior trace plots,
@@ -39,7 +39,7 @@ def make(in_csv: Path, out_dir: Path) -> None:
     ax.plot(df["year"], df["mean"], lw=1.2, label="reconstruction")
     ax.set_xlabel("Year AD")
     ax.set_ylabel("Composite (z-score units)")
-    ax.set_title("PReSto template — demo reconstruction (z-score composite)")
+    ax.set_title("Presto template — demo reconstruction (z-score composite)")
     ax.legend(loc="best", frameon=False)
     ax.grid(alpha=0.3, linewidth=0.5)
     fig.tight_layout()

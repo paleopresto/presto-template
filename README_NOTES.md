@@ -1,4 +1,4 @@
-# PReSto reconstruction — TODO: rename your reconstruction here
+# Presto reconstruction — TODO: rename your reconstruction here
 
 > This file is **prepended verbatim** to the auto-generated `README.md`
 > by `update-readme.yml`. Use it for hand-written prose that should

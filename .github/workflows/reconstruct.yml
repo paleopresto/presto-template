@@ -2,7 +2,7 @@
 #   prepare-data  — acquires the LiPD proxy data (one of two pathways)
 #   reconstruct   — builds the container, runs the pipeline, commits results
 #
-# Triggered automatically when PReSto commits `query_params.json`, or
+# Triggered automatically when Presto commits `query_params.json`, or
 # manually via the Actions tab (workflow_dispatch).
 #
 # CUSTOMIZATION: most authors don't need to edit this file. The two
@@ -17,7 +17,7 @@ name: Reconstruction
 on:
   push:
     paths:
-      - 'query_params.json'   # PReSto commits this LAST so all files are present
+      - 'query_params.json'   # Presto commits this LAST so all files are present
   workflow_dispatch:
     inputs:
       unique_id:

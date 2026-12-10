@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: If you use this reconstruction, please cite the references below. Additionally,
   please cite the underlying paleoclimate data sources listed in data_references.bib
   (482 publications across 647 datasets) and the lipdverse compilation.
-title: PReSto reconstruction template
+title: Presto reconstruction template
 type: software
 authors:
 - family-names: Your last name
@@ -17,7 +17,7 @@ references:
   year: 2026
   notes: Method reference for the reconstruction wrapped by this template.
 - type: software
-  title: The Paleoclimate Reconstruction Storehouse (PReSto) platform
+  title: The Paleoclimate Reconstruction Storehouse (Presto) platform
   authors:
   - family-names: Edge
     given-names: David

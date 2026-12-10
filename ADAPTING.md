@@ -88,12 +88,12 @@ GitHub Releases cap individual assets at 2 GB. If your reconstruction emits a Ne
 - Use `ncks` to split along the record dim into `*.part<i>of<N>.nc` pieces (see `presto-holocene_da/.github/workflows/release-recon.yml` for the split logic).
 - Add a `merge-recon-netcdf.yml` workflow (copy from `presto-holocene_da/.github/workflows/merge-recon-netcdf.yml`) that users dispatch to reassemble via `ncrcat`.
 
-## 6. Going live with PReSto
+## 6. Going live with Presto
 
 1. **Enable Pages** (one-time): Settings → Pages → Source = "GitHub Actions".
-2. **Set the About URL** (one-time, optional): use the ⚙ next to "About" on the repo home page to paste your Pages URL. The PReSto webhook handler does this automatically for PReSto-orchestrated forks (it has the admin scope the workflow `GITHUB_TOKEN` lacks).
+2. **Set the About URL** (one-time, optional): use the ⚙ next to "About" on the repo home page to paste your Pages URL. The Presto webhook handler does this automatically for Presto-orchestrated forks (it has the admin scope the workflow `GITHUB_TOKEN` lacks).
 3. **Mark as a GitHub template** (recommended): Settings → "Template repository" checkbox. Lets others click "Use this template" on your repo home page.
-4. **Tell the PReSto team** to wire your template into the platform UI. They'll need: the repo URL, the path to `config/user_config.yml`, the schema of your config (so they can render form inputs), and whether your output is spatial.
+4. **Tell the Presto team** to wire your template into the platform UI. They'll need: the repo URL, the path to `config/user_config.yml`, the schema of your config (so they can render form inputs), and whether your output is spatial.
 
 ## Conventions baked in
 

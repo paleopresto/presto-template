@@ -1,4 +1,4 @@
-# Self-contained container for a PReSto reconstruction.
+# Self-contained container for a Presto reconstruction.
 #
 # Three layers, ordered by change frequency (least → most). Docker
 # caches each layer independently, so editing scripts/ re-runs only the
@@ -56,7 +56,7 @@ RUN chmod +x /app/entrypoint.sh
 
 # CI mounts these paths at runtime:
 #   /proxies/lipd_legacy.pkl       (RO)   — proxy data from lipdverse
-#   /app/config/user_config.yml    (RO)   — overwritten per run by PReSto
+#   /app/config/user_config.yml    (RO)   — overwritten per run by Presto
 #   /results                       (RW)   — outputs land here
 # Defaults below let `docker run presto-template:local` work standalone
 # for local dev (mount a pickle into /proxies/lipd_legacy.pkl first).

@@ -1,6 +1,6 @@
-# PReSto reconstruction config — user-overwritable knobs.
+# Presto reconstruction config — user-overwritable knobs.
 #
-# This file is OVERWRITTEN by the PReSto server on each reconstruction
+# This file is OVERWRITTEN by the Presto server on each reconstruction
 # submission with the user's chosen parameters. The version committed
 # here is the DEFAULT used by manual / local runs and CI smoke tests.
 #
@@ -10,7 +10,7 @@
 #     of nesting) so scripts/generate_readme.py can render it as a
 #     markdown table without special handling.
 #   - Document every knob with a short comment explaining valid ranges /
-#     options. PReSto's UI surfaces these comments to users.
+#     options. Presto's UI surfaces these comments to users.
 
 # ── DEMO KNOBS ──────────────────────────────────────────────────────
 # Used only by scripts/reconstruct.py (the placeholder algorithm).

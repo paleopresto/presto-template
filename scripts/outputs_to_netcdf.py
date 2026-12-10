@@ -49,7 +49,7 @@ def convert(in_csv: Path, out_nc: Path) -> None:
         },
         coords={"time": df["year"].to_numpy(dtype=int)},
         attrs={
-            "title":       "PReSto template demo reconstruction",
+            "title":       "Presto template demo reconstruction",
             "source":      "presto-template demo pipeline (mean composite)",
             "Conventions": "CF-1.10",
         },
